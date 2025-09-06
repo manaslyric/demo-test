@@ -3,8 +3,6 @@ from typing import Dict, Any
 import pandas as pd
 
 
-
-
 def run(
     inputs: Dict[str, pd.DataFrame],
     parameters: Dict[str, Any],
